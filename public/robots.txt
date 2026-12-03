@@ -1,0 +1,15 @@
+# robots.txt
+
+# 所有爬虫：禁止访问 /api/ 下的接口
+User-agent: *
+Disallow: /api/
+
+# OpenAI / GPT 训练相关爬虫：全站禁止
+User-agent: GPTBot
+Disallow: /
+
+# Anthropic / Claude 训练相关爬虫：全站禁止
+User-agent: ClaudeBot
+Disallow: /
+
+
